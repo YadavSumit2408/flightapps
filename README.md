@@ -54,7 +54,7 @@ flutter:
 Bash
 
 # Clone the repository
-git clone https://github.com/yourusername/flightapp.git
+git clone https://github.com/YadavSumit2408/flightapps.git
 
 # Navigate to the project folder
 cd flightapp
